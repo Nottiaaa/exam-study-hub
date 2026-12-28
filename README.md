@@ -14,11 +14,6 @@
   <img src="https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
 </p>
 
-<p>
-  <a href="https://github.com/Nottiaaa/english-study/commits/main">
-    <img src="https://img.shields.io/github/last-commit/Nottiaaa/english-study?style=flat-square&color=8A9A83" alt="Last commit">
-  </a>
-</p>
 
 </div>
 
