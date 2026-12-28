@@ -1,28 +1,34 @@
+<div align="center">
+
 # 考研复习工具
 
-自用的学习入口，整理英语一、408 和政治的复习资料与小工具。
+英语一 · 计算机 408 · 思想政治理论
 
-**在线使用：** https://nottiaaa.github.io/english-study/
+个人使用的复习资料与学习工具入口
+
+**[打开在线页面 →](https://nottiaaa.github.io/english-study/)**
+
+</div>
+
+---
 
 ## 学习入口
 
-### 英语一
-- [作文精背](https://nottiaaa.github.io/english-study/english/essays/)
-- [单词速刷](https://nottiaaa.github.io/english-study/vocab-mobile.html)
-- [知经造句训练](https://nottiaaa.github.io/english-study/english-sentences/)
-- [知经写作讲义](https://nottiaaa.github.io/english-study/english-writing/)
+| 科目 | 模块 | 入口 |
+|:---|:---|:---|
+| **英语一** | 作文精背 | [打开](https://nottiaaa.github.io/english-study/english/essays/) |
+| **英语一** | 单词速刷 | [打开](https://nottiaaa.github.io/english-study/vocab-mobile.html) |
+| **英语一** | 知经造句训练 | [打开](https://nottiaaa.github.io/english-study/english-sentences/) |
+| **英语一** | 知经写作讲义 | [打开](https://nottiaaa.github.io/english-study/english-writing/) |
+| **计算机 408** | 历史错题复习 | [打开](https://nottiaaa.github.io/408-study-plan/) |
+| **思想政治理论** | 肖四 · 40 问 | [打开](https://nottiaaa.github.io/english-study/politics/xiao4/) |
+| **思想政治理论** | 大题研判 · 25 问 | [打开](https://nottiaaa.github.io/english-study/politics/predictions/) |
 
-### 计算机 408
-- [408 错题复习](https://nottiaaa.github.io/408-study-plan/)
-- 详细内容在 [408-study-plan](https://github.com/Nottiaaa/408-study-plan) 中维护。
-
-### 思想政治理论
-- [肖四 · 40 问](https://nottiaaa.github.io/english-study/politics/xiao4/)
-- [大题研判 · 25 问](https://nottiaaa.github.io/english-study/politics/predictions/)
+408 的完整学习内容由 [408-study-plan](https://github.com/Nottiaaa/408-study-plan) 独立维护。
 
 ## 本地运行
 
-项目是静态网页，无需安装依赖。
+项目为静态网页，无需安装依赖。
 
 ```bash
 git clone https://github.com/Nottiaaa/english-study.git
@@ -30,7 +36,7 @@ cd english-study
 python3 -m http.server 8000
 ```
 
-然后打开 http://127.0.0.1:8000/
+浏览器访问 http://127.0.0.1:8000/
 
 ## 备注
 
