@@ -8,11 +8,23 @@
 
 **[打开在线页面 →](https://nottiaaa.github.io/english-study/)**
 
+<p>
+  <img src="https://img.shields.io/badge/HTML-静态网页-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML static website">
+  <img src="https://img.shields.io/badge/Type-Study%20Tools-4776A8?style=flat-square" alt="Study tools">
+  <img src="https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
+</p>
+
+<p>
+  <a href="https://github.com/Nottiaaa/english-study/commits/main">
+    <img src="https://img.shields.io/github/last-commit/Nottiaaa/english-study?style=flat-square&color=8A9A83" alt="Last commit">
+  </a>
+</p>
+
 </div>
 
 ---
 
-## 学习入口
+## 📚 学习入口
 
 | 科目 | 模块 | 入口 |
 |:---|:---|:---|
@@ -26,7 +38,7 @@
 
 408 的完整学习内容由 [408-study-plan](https://github.com/Nottiaaa/408-study-plan) 独立维护。
 
-## 本地运行
+## 🚀 本地运行
 
 项目为静态网页，无需安装依赖。
 
@@ -38,6 +50,6 @@ python3 -m http.server 8000
 
 浏览器访问 http://127.0.0.1:8000/
 
-## 备注
+## 📝 备注
 
 各模块独立维护。政治页面的学习标记保存在浏览器本地，清理站点数据可能导致记录丢失。
