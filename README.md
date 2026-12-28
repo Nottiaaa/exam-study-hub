@@ -1,50 +1,36 @@
 <div align="center">
 
-# 考研复习工具
+# Exam Study Hub
 
-英语一 · 计算机 408 · 思想政治理论
+考研英语一 · 思想政治理论 · 计算机 408  
+个人学习与复习工具
 
-个人使用的复习资料与学习工具入口
+[**打开在线复习目录 →**](https://nottiaaa.github.io/english-study/)
 
-**[打开在线页面 →](https://nottiaaa.github.io/english-study/)**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML-静态网页-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML static website">
-  <img src="https://img.shields.io/badge/Type-Study%20Tools-4776A8?style=flat-square" alt="Study tools">
-  <img src="https://img.shields.io/badge/Deploy-GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages">
-</p>
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
----
-
 ## 📚 学习入口
 
-| 科目 | 模块 | 入口 |
-|:---|:---|:---|
-| **英语一** | 作文精背 | [打开](https://nottiaaa.github.io/english-study/english/essays/) |
-| **英语一** | 单词速刷 | [打开](https://nottiaaa.github.io/english-study/vocab-mobile.html) |
-| **英语一** | 知经造句训练 | [打开](https://nottiaaa.github.io/english-study/english-sentences/) |
-| **英语一** | 知经写作讲义 | [打开](https://nottiaaa.github.io/english-study/english-writing/) |
-| **计算机 408** | 历史错题复习 | [打开](https://nottiaaa.github.io/408-study-plan/) |
-| **思想政治理论** | 肖四 · 40 问 | [打开](https://nottiaaa.github.io/english-study/politics/xiao4/) |
-| **思想政治理论** | 大题研判 · 25 问 | [打开](https://nottiaaa.github.io/english-study/politics/predictions/) |
+| 科目 | 在线学习 |
+| --- | --- |
+| 英语一 | [作文精背](https://nottiaaa.github.io/english-study/english/essays/) · [单词速刷](https://nottiaaa.github.io/english-study/english/vocab-mobile.html) · [造句训练](https://nottiaaa.github.io/english-study/english/sentences/) · [写作讲义](https://nottiaaa.github.io/english-study/english/writing/) |
+| 政治 | [肖四背诵](https://nottiaaa.github.io/english-study/politics/xiao4/) · [大题研判](https://nottiaaa.github.io/english-study/politics/predictions/) |
+| 计算机 408 | [历史错题复习与进度](https://nottiaaa.github.io/english-study/cs408/) |
 
-408 的完整学习内容由 [408-study-plan](https://github.com/Nottiaaa/408-study-plan) 独立维护。
+各科独立维护，英语和政治学习记录保存在浏览器本地；408 支持通过 GitHub 同步进度。
 
-## 🚀 本地运行
+## 📂 仓库结构
 
-项目为静态网页，无需安装依赖。
+- `english/` — 英语学习
+- `politics/` — 政治学习
+- `cs408/` — 408 复习页面、进度与[复习规则](cs408/AGENTS.md)
+- `tab-icons/` — 共享图标
 
-```bash
-git clone https://github.com/Nottiaaa/english-study.git
-cd english-study
-python3 -m http.server 8000
-```
+## 本地运行
 
-浏览器访问 http://127.0.0.1:8000/
+在仓库根目录运行 `python3 -m http.server 8000`，访问 http://127.0.0.1:8000/ 。
 
-## 📝 备注
-
-各模块独立维护。政治页面的学习标记保存在浏览器本地，清理站点数据可能导致记录丢失。
